@@ -7,8 +7,10 @@
 Componente encargado de mostrar una grilla con todas las propinas obtenidas por el mozo. Contiene también un dropdown capaz de ordenar los datos de distintas formas.
 
 ## useTips
-Componente encargado de realizar las peticiones http hacia el Controller de la api.
+Componente encargado de realizar las peticiones http hacia el controller de la api.
 
+##tipModal
+Componente encargado de enviar la propina al controller.
 
 # Backend
 
