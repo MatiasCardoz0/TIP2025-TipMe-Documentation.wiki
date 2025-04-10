@@ -1,5 +1,4 @@
-![image](https://github.com/user-attachments/assets/8c14a0a9-a095-426c-917c-bb7a16751d30)
-
+![image](https://github.com/user-attachments/assets/00ab4c25-9918-47ce-ae71-60c43f4342ca)
 
 # Frontend
 
@@ -9,7 +8,7 @@ Componente encargado de mostrar una grilla con todas las propinas obtenidas por 
 ## useTips
 Componente encargado de realizar las peticiones http hacia el controller de la api.
 
-##tipModal
+## tipModal
 Componente encargado de enviar la propina al controller.
 
 # Backend
