@@ -4,6 +4,11 @@
 
 # Frontend
 
+## tipsScreen
+Componente encargado de mostrar una grilla con todas las propinas obtenidas por el mozo. Contiene también un dropdown capaz de ordenar los datos de distintas formas.
+
+## useTips
+Componente encargado de realizar las peticiones http hacia el Controller de la api.
 
 
 # Backend
@@ -18,4 +23,13 @@ Es el servicio encargado de procesar los datos obtenidos por el Controller y pas
 Es la clase encargada de registrar en la base de datos la propina realizada y obtener las propinas del mozo.
 
 # MySql
-Base de datos elegida para la solución propuesta. 
+- Mozo: contiene información relacionada a un mozo.
+- Propina: contiene la información de una propina registrada para un mozo.
+- Mesa: contiene la información pertinente a una mesa de un local.
+- Estado: contiene información del estado de una mesa. Las mismas pueden ser:
+      1. Disponible.
+      2. Reservada.
+      3. Ocupada.
+      4. Listo para ordenar.
+      5. Llamando mozo.
+      6. Limpieza
