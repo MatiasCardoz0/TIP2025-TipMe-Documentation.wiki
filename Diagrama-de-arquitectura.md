@@ -26,9 +26,9 @@ Es la clase encargada de registrar en la base de datos la propina realizada y ob
 - Propina: contiene la información de una propina registrada para un mozo.
 - Mesa: contiene la información pertinente a una mesa de un local.
 - Estado: contiene información del estado de una mesa. Las mismas pueden ser:
-      1. Disponible.
-      2. Reservada.
-      3. Ocupada.
-      4. Listo para ordenar.
-      5. Llamando mozo.
-      6. Limpieza
+1. Disponible.
+2. Reservada.
+3. Ocupada.
+4. Listo para ordenar.
+5. Llamando mozo.
+6. Limpieza
