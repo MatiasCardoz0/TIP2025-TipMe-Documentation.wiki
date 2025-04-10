@@ -9,7 +9,7 @@ La funcionalidad acordada con el docente fue la de tener:
 
 
 # Diagrama de casos de uso
-
+![image](https://github.com/user-attachments/assets/c728a12f-ccdf-4735-b419-f296dc69152e)
 
 # Descripción de casos de uso
 
