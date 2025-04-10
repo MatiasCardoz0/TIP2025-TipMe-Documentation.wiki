@@ -9,13 +9,13 @@
 # Backend
 
 ## propinaController
-es el controlador para propinas, contiene el endpoint POST registrar una propina en la base de datos.
+Es el controlador para propinas, contiene el endpoint POST registrar una propina en la base de datos.
 
 ## propinaService
- es el servicio encargado de procesar los datos obtenidos por el Controller y pasarle a la capa de Repository la tarea de registrar la propina en la base de datos.
+Es el servicio encargado de procesar los datos obtenidos por el Controller y pasarle a la capa de Repository la tarea de registrar la propina en la base de datos.
 
 ## propinaRepository
-es la clase encargada de registrar en la base de datos la propina realizada.
+Es la clase encargada de registrar en la base de datos la propina realizada.
 
 # MySql
 Base de datos elegida para la solución propuesta. 
