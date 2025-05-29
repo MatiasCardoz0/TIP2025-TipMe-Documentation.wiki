@@ -6,6 +6,8 @@ Las nuevas funcionalidades acordadas con el docente son los siguientes puntos:
 - Tener una pantalla donde poder ver la disposición de mesas.
 - Poder mover las mesas para ubicarlas a gusto.
 - Poder agregar y borrar mesas en la pantalla de mesas.
+- Poder pedir la cuenta.
+- Poder recibir notificación de un cliente pidiendo la cuenta.
 
 
 # Diagrama de casos de uso
