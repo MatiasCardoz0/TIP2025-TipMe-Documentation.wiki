@@ -6,7 +6,7 @@ Las nuevas funcionalidades acordadas con el docente son los siguientes puntos:
 - Poder guardar notas asociadas a una mesa.
 
 # Diagrama de casos de uso
-
+![image](https://github.com/user-attachments/assets/ed51692a-7eca-4c88-9bac-637112c62b41)
 
 
 # Descripción de casos de uso
